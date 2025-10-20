@@ -15,7 +15,6 @@ document.addEventListener('DOMContentLoaded', () => {
             return 0;
         }
 
-        // Critérios de pontuação
         if (password.length >= 8) {
             score += 1;
         }
@@ -63,4 +62,5 @@ document.addEventListener('DOMContentLoaded', () => {
         feedbackText.textContent = text;
         feedbackText.style.color = color === '#ddd' ? '#555' : color;
     }
+
 });
